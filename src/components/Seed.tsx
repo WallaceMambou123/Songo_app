@@ -26,7 +26,11 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.seed,
     position: 'absolute',
     borderWidth: 1,
-    borderColor: 'rgba(0,0,0,0.2)',
+    borderColor: 'rgba(0,0,0,0.25)',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.3,
+    shadowRadius: 1,
   },
 });
 
